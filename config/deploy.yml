@@ -1,4 +1,4 @@
-# <% server = 'some-server.umass.edu' %> # TODO: Fill in.
+# <% server = '192.168.50.187' %> # TODO: Fill in.
 
 service: geoblacklight
 image: umass-gis/geoblacklight
@@ -18,7 +18,7 @@ servers:
     - <%= server %>
 proxy:
   ssl: true
-  host: geodata.library.umass.edu
+  host: geoblacklight.umbos.net
 env:
   clear:
     SOLR_URL: "http://geoblacklight-solr:8983/solr/geoblacklight"
